@@ -28,6 +28,8 @@ cv2.waitKey(...)
 
 を使っています。こいつらがQtを呼び出しています。
 
+https://github.com/Desert-sabaku/suzukaze/blob/694a6e2eb01c503ab79d30fa3ba53be1c3f44652/gesture_detection/modules/app.py#L127-L132
+
 そんで、Linux向けのopencv-python wheelは、ウィンドウ表示をQt 5で実装しています。そのため、アプリ自身がQtを直接使っていなくても、内部的にはQtの次の機能が動きます。
 
 ```
