@@ -39,6 +39,36 @@ https://github.com/Desert-sabaku/suzukaze/blob/694a6e2eb01c503ab79d30fa3ba53be1c
             └─ ロケール／文字列照合
 ```
 
+# どうするのか
+
+真っ先に思いつくのは、ロケールを設定してしまえばいいです。
+
+```sh
+sudo locale-gen ja_JP.UTF-8
+```
+
+で、ロケールの生成。
+
+```sh
+sudo update-locale
+```
+
+でシステムにロケールを設定。
+
+```sh
+locale -a
+```
+
+で確認。
+
+これで起動できます。また、あえて全体に設定する必要もないな、という場合には環境変数`LC_ALL`を使って
+
+```sh
+LC_ALL=ja_JP.UTF-8 uv run main.py
+```
+
+でいいです。
+
 # 参考：ロケールとは何ぞや
 
 詳しくは`man 5 locale`や`man 7 locale`を読みましょう。
