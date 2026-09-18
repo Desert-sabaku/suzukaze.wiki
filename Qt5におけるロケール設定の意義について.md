@@ -41,7 +41,7 @@ https://github.com/Desert-sabaku/suzukaze/blob/694a6e2eb01c503ab79d30fa3ba53be1c
 
 # どうするのか
 
-真っ先に思いつくのは、ロケールを設定してしまえばいいです。
+真っ先に思いつくのは、ロケールを設定してしまうことです。
 
 ```sh
 sudo locale-gen ja_JP.UTF-8
@@ -61,7 +61,7 @@ locale -a
 
 で確認。
 
-これで起動できます。また、あえて全体に設定する必要もないな、という場合には環境変数`LC_ALL`を使って
+これで起動できます。また、あえてグローバルに設定する必要もないな、という場合には環境変数`LC_ALL`を使って
 
 ```sh
 LC_ALL=ja_JP.UTF-8 uv run main.py
