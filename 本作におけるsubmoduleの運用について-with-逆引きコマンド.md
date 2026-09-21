@@ -4,9 +4,10 @@
 |---|---|
 |clone|`git clone --recurse-submodules git@github.com:Desert-sabaku/suzukaze.git`|
 |submoduleだけ追加clone|`git submodule update --init --recursive`|
-|編集|普通に`shared`をいじる|
+|親のsubmodule参照を更新|`shared`内でfetchし，親でmerge．もしくは単に`git submodule update --remote`|
+|`shared`を編集|普通に`shared`をいじる|
 |`shared`にコミット|普通に`git commit`|
-|親のsubmodule参照を更新|`git submodule update --remote`|
+|`shared`の差分|`git diff --cached --submodule`|
 |子のpushを忘れている場合，親のsubmoudule更新を止める|`git push --recurse-submodules=check`|
 |そもそも一緒にpushしてくれる|`git push --recurse-submodules=on-demand`|
 
