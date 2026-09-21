@@ -6,7 +6,7 @@
 |submoduleだけ追加clone|`git submodule update --init --recursive`|
 |編集|普通に`shared`をいじる|
 |`shared`にコミット|普通に`git commit`|
-|親のsubmodule参照を更新|`.gitsubmodule`を更新|
+|親のsubmodule参照を更新|`git submodule update --remote`|
 |子のpushを忘れている場合，親のsubmoudule更新を止める|`git push --recurse-submodules=check`|
 |そもそも一緒にpushしてくれる|`git push --recurse-submodules=on-demand`|
 
