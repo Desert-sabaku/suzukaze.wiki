@@ -19,6 +19,6 @@
 
 1. 初めての方は両リポジトリの招待を受けてください．
 2. submoduleごとローカルに落としてください．
-3. `gesture-detection/shared`としてsubmoduleが落ちます．参照元はprivateなのでコラボレーターでないと拒否られます．
+3. `gesture-detection/shared`としてsubmoduleが落ちます．参照先はprivateなのでコラボレーターでないと拒否られます．
 
 参照等を適切に管理しないと壊れるので注意してください．
